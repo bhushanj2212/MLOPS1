@@ -1,144 +1,65 @@
-Student Performance Prediction Using Machine Learning
-📌 Project Overview
+Iris Flower Classification – ML Ops Practical 1
 
-The Student Performance Prediction project uses Machine Learning techniques to analyze student academic and personal information and predict their final academic grades.
+1. Project Overview
 
-The project aims to identify factors that may influence student performance and build a predictive model using Python and Scikit-learn.
+This project focuses on the Iris Flower Classification problem using Machine Learning. The objective is to classify Iris flowers into different species based on their sepal and petal measurements.
 
-🎯 Project Objectives
-Create and manage a Machine Learning project using GitHub.
-Collect and upload the Student Performance dataset.
-Perform data cleaning and preprocessing.
-Conduct Exploratory Data Analysis (EDA).
-Identify important factors affecting student performance.
-Train Machine Learning models to predict final student grades.
-Evaluate model performance using appropriate metrics.
-Collaborate with team members using Git branches and Pull Requests.
-📊 Dataset Description
+2. Dataset Description
 
-Dataset Name: Student Performance Dataset
+The project uses the "Iris.csv" dataset.
 
-Source: UCI Machine Learning Repository
+- Total Records: 150
+- Total Features/Columns: 6
+- Target Variable: Species
+- File Format: CSV
 
-Download: https://archive.ics.uci.edu/dataset/320/student+performance
+Dataset Attributes
 
-The dataset contains student academic records and demographic information collected from two Portuguese schools.
+Column Name| Description
+Id| Unique identification number
+SepalLengthCm| Length of the sepal in cm
+SepalWidthCm| Width of the sepal in cm
+PetalLengthCm| Length of the petal in cm
+PetalWidthCm| Width of the petal in cm
+Species| Type of Iris flower (target variable)
 
-It includes two files:
+3. Iris Flower Species
 
-student-mat.csv – Mathematics student performance.
-student-por.csv – Portuguese language student performance.
-Important Features
-Feature	Description
-school	Student's school
-sex	Student's gender
-age	Student's age
-studytime	Weekly study time
-failures	Number of past class failures
-absences	Number of school absences
-G1	First period grade
-G2	Second period grade
-G3	Final grade (Target)
+The dataset contains three species:
 
-Target Variable: G3 (Final Grade)
+1. Iris-setosa
+2. Iris-versicolor
+3. Iris-virginica
 
-The final grade ranges from 0 to 20.
+4. Machine Learning Algorithm
 
-🛠️ Technologies Used
-Python
-Pandas
-NumPy
-Matplotlib
-Seaborn
-Scikit-learn
-Jupyter Notebook
-Git and GitHub
-📂 Project Structure
-text
-student-performance-prediction/
-│
-├── dataset/
-│   ├── student-mat.csv
-│   └── student-por.csv
-│
-├── notebooks/
-│   └── student_analysis.ipynb
-│
-├── src/
-│   └── train_model.py
-│
-├── models/
-│   └── student_performance_model.pkl
+K-Nearest Neighbors (KNN) Classification can be used to predict the species of an Iris flower based on its measurements.
+
+5. Technologies Used
+
+- Python
+- Pandas
+- NumPy
+- Scikit-learn
+- Git
+- GitHub
+
+6. Project Objectives
+
+- Understand dataset structure.
+- Perform data preprocessing.
+- Train a Machine Learning classification model.
+- Track project files using Git.
+- Maintain version control using GitHub.
+- Collaborate using branches and pull requests.
+
+7. Repository Structure
+
+ML-Ops-Practical-1/
 │
 ├── README.md
-├── requirements.txt
-└── .gitignore
+└── Iris.csv
 
-⚙️ Machine Learning Workflow
-Dataset collection
-Data loading and exploration
-Data preprocessing
-Exploratory Data Analysis
-Feature selection
-Train-test splitting
-Model training
-Model evaluation
-Model saving and prediction
-🤖 Machine Learning Algorithms
+8. Conclusion
 
-The project can explore the following regression algorithms:
-
-Linear Regression
-Decision Tree Regressor
-Random Forest Regressor
-
-The models will be compared to identify the most suitable approach.
-
-📈 Model Evaluation
-
-The models will be evaluated using:
-
-Mean Absolute Error (MAE)
-Mean Squared Error (MSE)
-Root Mean Squared Error (RMSE)
-R² Score
-🚀 Installation and Execution
-1. Clone the repository
-bash
-git clone https://github.com/USERNAME/REPOSITORY-NAME.git
-cd REPOSITORY-NAME
-
-2. Install dependencies
-bash
-pip install -r requirements.txt
-
-3. Train the model
-bash
-python src/train_model.py
-
-👥 Team Collaboration
-
-This project follows a collaborative GitHub workflow.
-
-Team members clone the repository.
-Each member creates a separate feature branch.
-Changes are committed and pushed to GitHub.
-Pull Requests are submitted for review.
-Approved changes are merged into the main branch.
-📌 Expected Outcomes
-Understand the complete Machine Learning workflow.
-Analyze student performance data.
-Identify factors associated with academic grades.
-Train and evaluate regression models.
-Practice GitHub version control and team collaboration.
-⚠️ Disclaimer
-
-This project is intended for educational purposes. Predictions are estimates and should not be used as the sole basis for academic decisions about students.
-
-📄 License
-
-This project is intended for educational and learning purposes.
-
-Project: Student Performance Prediction Using Machine Learning
-Domain: Machine Learning | Educational Data Analysis
-Language: Python
+This project demonstrates the use of Git and GitHub for version control in a Machine Learning project. It also introduces the Iris dataset and its application in flower species classification.
